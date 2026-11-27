@@ -53,7 +53,7 @@ function App() {
       <ul>
         {customers.map((c) => (
           <li key={c.id}>
-            {c.name} <small>{c.id.slice(0, 8)}</small>
+            {c.name} <small>{String(c.id.slice(0, 8))}</small>
           </li>
         ))}
       </ul>
